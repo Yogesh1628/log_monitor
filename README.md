@@ -7,7 +7,7 @@ This is a Node.js application that watches log files and provides real-time upda
 
 1. Clone the repository:
 ```bash
-git clone <your-repository-url>
+git clone "https://github.com/Yogesh1628/log_monitor.git"
 ```
 
 2. Navigate to the backend directory:
